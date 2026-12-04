@@ -1,16 +1,19 @@
-set termguicolors
-set background=dark
-syntax on
-set tabstop=4
-set shiftwidth=4
-set softtabstop=4
-set autoindent
-set smartindent
-set number
-set relativenumber
-set cursorline
-set laststatus=2
+set termguicolors 
+set background=dark 
+syntax on 
+set tabstop=4 
+set shiftwidth=4 
+set softtabstop=4 
+set autoindent 
+set smartindent 
+set number 
+set relativenumber 
+set cursorline 
+set laststatus=2 
 set noshowmode
+
+packadd termdebug
+
 
 nnoremap <Leader>cc :set colorcolumn=80<cr>
 
